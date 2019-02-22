@@ -28,9 +28,8 @@ Function BrowseForFile()
     shell.RegDelete "HKEY_CURRENT_USER\Volatile Environment\MsgResp"
 End Function
 
-'Author: Demon
-'Website: http://demon.tw
-'Date: 2011/6/2
-
 path = BrowseForFile()
 If path <> "" Then WScript.Echo path
+
+
+HTML的部分也可以单独用个文件然后在VBS里Call
