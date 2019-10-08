@@ -1,0 +1,22 @@
+一 查询端口被那个程序在占用 
+
+1:）开始==》运行==》cmd，或者是window+R组合键，调出命令窗口 
+
+2:）输入命令： netstat  -aon|findstr  80，列出所有80端口的情况。可以看到pid是4。
+
+3:）在任务管理器查看pid对应的程序是哪个
+
+二 禁用http服务（解决端口占用system）
+
+1:）cmd   依次运行以下
+
+2:）关闭http服务：net stop http
+
+3:）设置禁用http服务：Sc config http start= disabled
+
+在按照上面的方式查询一遍  可以看到80端口已经不被占用了(如果不能禁用  或者没权限  可以尝试用管理员运行cmd  同样的方式输入以上)
+
+三 开启http服务
+
+1:）以管理员身份运行cmd 输入: sc config http start= demand & net start http
+稍等片刻就可以看到开启了http服务
