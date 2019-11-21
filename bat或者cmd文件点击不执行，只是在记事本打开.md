@@ -1,0 +1,23 @@
+1.打开注册表
+   在运行里输入regedit
+2.修改注册表
+  HKEY_CURRENT_USER
+          |
+          SoftWare
+             |
+              Microsoft
+                 |
+                  Windows
+                      |
+                       CurrentVersion
+                              |
+                              Explore
+                                  |
+                                  FileExts
+                                       |
+                                       .bat
+                                          |
+                                          OpenWithList---MRUList删除掉以及Data值里的对应项
+                                            |
+                                             UserChoice删除掉
+3.关闭注册表即可
